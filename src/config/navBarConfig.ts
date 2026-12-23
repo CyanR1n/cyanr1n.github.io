@@ -63,7 +63,7 @@ const links: (NavBarLink | LinkPreset)[] = [
 			},
 			{
 				name: "GitHub",
-				url: "https://github.com/KaguyaRing",
+				url: "https://github.com/CyanR1n",
 				external: true,
 				icon: "fa7-brands:github",
 			},

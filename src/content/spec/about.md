@@ -8,7 +8,7 @@
 
 该博客基于 [Firefly](https://github.com/CuteLeaf/Firefly) 主题模板进行构建，Firefly 是基于 [Fuwari](https://github.com/saicaca/fuwari) 的二次开发。
 
-::github{repo="KaguyaRing/kaguyaring.github.io"}
+::github{repo="CyanR1n/cyanr1n.github.io"}
 
 ## 感谢
 
@@ -28,4 +28,4 @@
 
 ## 友情链接
 
-如果想要申请友情链接的话，请在这里提 [issue](https://github.com/KaguyaRing/kaguyaring.github.io/issues) 吧~
+如果想要申请友情链接的话，请在这里提 [issue](https://github.com/CyanR1n/cyanr1n.github.io/issues) 吧~
