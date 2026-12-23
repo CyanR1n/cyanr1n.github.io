@@ -9,7 +9,7 @@ export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.png",
 
 	// 名字
-	name: "辉夜铃Ring",
+	name: "青凛CyanR1n",
 
 	// 个人签名
 	bio: "一切都是因为好奇，所以想要知道那些未曾知晓的事物。",
@@ -42,7 +42,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "GitHub",
 			icon: "fa7-brands:github",
-			url: "https://github.com/KaguyaRing",
+			url: "https://github.com/CyanR1n",
 			showName: false,
 		},
 	],

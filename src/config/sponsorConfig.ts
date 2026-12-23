@@ -36,7 +36,7 @@ export const sponsorConfig: SponsorConfig = {
 			enabled: true,
 		},
 		{
-			name: "ko-fi",
+			name: "ko-fi(无法登录建议不使用此捐赠方式)",
 			icon: "simple-icons:kofi",
 			qrCode: "",
 			link: "https://ko-fi.com/KaguyaRing",
@@ -47,7 +47,7 @@ export const sponsorConfig: SponsorConfig = {
 			name: "爱发电",
 			icon: "simple-icons:afdian",
 			qrCode: "",
-			link: "https://afdian.com/a/KaguyaRing",
+			link: "https://afdian.com/a/CyanR1n",
 			description: "通过 爱发电 进行赞助",
 			enabled: true,
 		},

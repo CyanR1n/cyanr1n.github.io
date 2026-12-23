@@ -2,11 +2,11 @@
 
 ## 仓库简介
 
-这里是辉夜铃Ring的博客仓库的说，使用了 Github Action 等方式生成部署博文到 Github Page。
+这里是青凛CyanR1n的博客仓库的说，使用了 Github Action 等方式生成部署博文到 Github Page。
 
-博客地址:<a href="https://blog.kaguyaring.top">https://blog.kaguyaring.top</a>
+博客地址:<a href="https://blog.cyanrin.top">https://blog.cyanrin.top</a>
 
-- [点我跳转到辉夜铃Ring的博客~](https://blog.kaguyaring.top)
+- [点我跳转到青凛CyanR1n的博客~](https://blog.cyanrin.top)
 
 ## 博客
 
@@ -14,7 +14,7 @@
 
 ## 友情链接
 
-如果想要申请友情连接的话,请在这里提[issue](https://github.com/KaguyaRing/kaguyaring.github.io/issue)吧~
+如果想要申请友情连接的话,请在这里提[issue](https://github.com/CyanR1n/cyanr1n.github.io/issue)吧~
 
 ## 许可
 
